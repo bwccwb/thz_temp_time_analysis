@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thz-analysis"
+version = "0.1.0"
+description = "Analysis toolkit for THz spectrometer temperature/time studies"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scipy>=1.9",
+    "matplotlib>=3.6",
+    "Pillow>=9.0",
+]
+
+[tool.setuptools]
+# The library is the thz_analysis package; data folders are not packaged.
+packages = ["thz_analysis"]
